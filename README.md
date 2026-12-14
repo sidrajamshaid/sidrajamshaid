@@ -4,135 +4,73 @@
 Data Engineering | Backend Development | AI
 </h3>
 
-<p align="center">Copenhagen, Denmark 🇩🇰</p>
-
-<p align="center">
-<a href="https://www.linkedin.com/in/sidrajamshaid/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-</p>
+<p align="center">📍 Copenhagen, Denmark</p>
 
 ## About Me
 
-I am a Data Engineer with a background in data analytics,
+I'm a data engineer with a background in data analytics,
 machine learning and software quality assurance.
 
-I enjoy building automated data pipelines, developing
-backend solutions and transforming complex data into
-meaningful insights.
+I enjoy working with data, solving problems and building
+solutions that make everyday processes simpler and more
+efficient.
 
-Currently, I am expanding my software development skills
-at HackYourFuture Denmark, with the intention of specialising
-in Backend Development.
+I'm currently part of HackYourFuture Denmark, where I'm
+building on my previous experience and developing my
+software development skills. I plan to specialise in
+backend development, an area that naturally connects
+with my interest in data, databases and automation.
 
-- Microsoft Azure AI Fundamentals certified (AI-900)
-- Interested in Data Engineering, Backend Development and AI
-- Background in Software Quality Assurance
-- Passionate about problem-solving and continuous learning
-- Open to new professional opportunities
+I enjoy exploring new technologies, working on practical
+projects and learning from others.
 
-## Technical Skills
+## Technologies & Tools
 
-### Programming Languages
+**Programming and web technologies**
 
-<img src="https://skillicons.dev/icons?i=python,js" />
+<img src="https://skillicons.dev/icons?i=python,js,html,css" />
 
-### Backend & Databases
+**Backend and databases**
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,sqlite" />
 
-### Cloud & Development Tools
+**Development and cloud tools**
 
 <img src="https://skillicons.dev/icons?i=azure,git,github,postman,vscode" />
 
-### Web Technologies
-
-<img src="https://skillicons.dev/icons?i=html,css" />
-
-### Data Engineering & Analytics
-
-- ETL and automated data pipelines
-- Pandas, NumPy and pdfplumber
-- SQL and database design
-- Power BI and DAX
-- Grafana
-- Data visualization and reporting
-
-### Artificial Intelligence & Machine Learning
-
-- Scikit-learn
-- Regression models
-- Data preprocessing
-- Feature engineering
-- Model evaluation
-- Azure AI Fundamentals
-
-### Software Development & Quality Assurance
-
-- REST API development
-- API testing with Postman
-- Software testing and quality assurance
-- Agile and Scrum
-- Git and version control
-- Collaborative software development
+I also work with pandas, scikit-learn, Power BI,
+Grafana and NumPy for data analysis, automation
+and machine learning.
 
 ## Featured Projects
 
-### ETL and BI Reporting Pipeline
+### [Doppelweiss ETL Pipeline](https://github.com/sidrajamshaid/Doppelweiss-ETL-PipeLine)
 
-Automated email-based PDF ingestion, data extraction
-using Python, data transformation with pandas,
-PostgreSQL storage, Grafana dashboards and Power BI
-reports with custom DAX measures.
+A project I developed to automate data extraction from
+PDF reports. It helps organise information in a database
+and makes reporting and data analysis easier.
 
-### Car Price Predictor
+### [Car Price Predictor](https://github.com/sidrajamshaid/car-price-predictor)
 
-A machine learning regression model for predicting
-car prices using Python and scikit-learn.
+A machine learning project where I explored how
+different car features influence prices and built
+a model to predict them.
 
-[View Repository](https://github.com/sidrajamshaid/car-price-predictor)
+### [HackYourFuture Foundation Projects](https://github.com/sidrajamshaid/hyf-assignment-template)
 
-### Game Data Analysis
+A collection of projects and exercises from my time
+at HackYourFuture, where I have worked with databases,
+APIs, JavaScript and web development.
 
-Data analysis project focused on exploring game data
-and extracting meaningful insights.
+## Certification
 
-### HackYourFuture Foundation Projects
-
-A collection of practical software development projects
-covering JavaScript, SQL, database design, REST APIs,
-backend development and web technologies.
-
-[View Repository](https://github.com/sidrajamshaid/hyf-assignment-template)
-
-## Certifications
-
-![Microsoft Azure](https://img.shields.io/badge/Microsoft-Azure_AI_Fundamentals_AI--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-
-## Currently Learning
-
-- Backend development
-- API development and integration
-- Database management
-- Software architecture
-- Collaborative software development
-
-## Areas of Interest
-
-- Data Engineering
-- Backend Development
-- Artificial Intelligence
-- Machine Learning
-- Cloud Computing
-- Process Automation
-
-## GitHub Activity
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sidrajamshaid&layout=compact&theme=transparent&hide_border=true)
+Microsoft Certified: Azure AI Fundamentals (AI-900)
 
 ## Let's Connect
 
-I am always interested in learning, collaborating
-and exploring new professional opportunities.
+I'm always happy to connect with people who share
+an interest in technology, data and software development.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/sidrajamshaid/)
+<a href="https://www.linkedin.com/in/sidrajamshaid/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
